@@ -5708,3 +5708,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-11-28T20:55Z — rejected: (physics) Implement `projectile_range` in app/toolkit/physics.py: compute the range of a projectile. Add a pytest in tests/toolkit/test_physics.py covering the documented behaviour and at least one edge case, and export `projectile_range` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-11-28T22:53Z — skipped: (physics) Implement `projectile_range` in app/toolkit/physics.py: compute the range of a projectile. Add a pytest in tests/toolkit/test_physics.py covering the documented behaviour and at least one edge case, and export `projectile_range` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
