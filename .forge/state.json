@@ -1,5 +1,4 @@
 {
-  "(compression) Implement `lz77_decompress` in app/toolkit/compression.py: decompress simple LZ77 output. Add a pytest in tests/toolkit/test_compression.py covering the documented behaviour and at least one edge case, and export `lz77_decompress` from app/toolkit/__init__.py.": 2,
   "__builder_fingerprint__": "f2e8d536f3bc6e7e",
   "__last_failures__": {}
 }
