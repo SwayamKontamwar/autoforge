@@ -5742,3 +5742,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-11-30T11:50Z — rejected: (scheduling) Implement `interval_schedule` in app/toolkit/scheduling.py: yield times separated by a fixed interval. Add a pytest in tests/toolkit/test_scheduling.py covering the documented behaviour and at least one edge case, and export `interval_schedule` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
