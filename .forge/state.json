@@ -1,5 +1,5 @@
 {
-  "(scheduling) Implement `interval_schedule` in app/toolkit/scheduling.py: yield times separated by a fixed interval. Add a pytest in tests/toolkit/test_scheduling.py covering the documented behaviour and at least one edge case, and export `interval_schedule` from app/toolkit/__init__.py.": 1,
+  "(scheduling) Implement `interval_schedule` in app/toolkit/scheduling.py: yield times separated by a fixed interval. Add a pytest in tests/toolkit/test_scheduling.py covering the documented behaviour and at least one edge case, and export `interval_schedule` from app/toolkit/__init__.py.": 2,
   "__builder_fingerprint__": "f2e8d536f3bc6e7e",
   "__last_failures__": {}
 }
