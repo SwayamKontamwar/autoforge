@@ -5798,3 +5798,9 @@ $ test-suite check
 Rejected: the patch changed production code under app/ but the suite still collects 701 tests, so nothing new proves the work. Add a test that fails without this change.
 
 ```
+
+## 2026-12-01T19:31Z — skipped: (statemachine) Implement `to_dot` in app/toolkit/statemachine.py: render a state machine as Graphviz dot text. Add a pytest in tests/toolkit/test_statemachine.py covering the documented behaviour and at least one edge case, and export `to_dot` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
