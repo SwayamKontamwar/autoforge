@@ -5804,3 +5804,7 @@ Rejected: the patch changed production code under app/ but the suite still colle
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-02T04:59Z — rejected: (graphx) Implement `tarjan_scc` in app/toolkit/graphx.py: find strongly connected components via Tarjan. Add a pytest in tests/toolkit/test_graphx.py covering the documented behaviour and at least one edge case, and export `tarjan_scc` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
