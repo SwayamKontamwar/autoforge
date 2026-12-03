@@ -5840,3 +5840,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-03T18:55Z — rejected: (checkdigit) Implement `damm_checksum` in app/toolkit/checkdigit.py: compute the Damm checksum of a numeric string. Add a pytest in tests/toolkit/test_checkdigit.py covering the documented behaviour and at least one edge case, and export `damm_checksum` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-03T20:59Z — skipped: (checkdigit) Implement `damm_checksum` in app/toolkit/checkdigit.py: compute the Damm checksum of a numeric string. Add a pytest in tests/toolkit/test_checkdigit.py covering the documented behaviour and at least one edge case, and export `damm_checksum` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
