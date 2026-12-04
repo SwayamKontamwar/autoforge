@@ -5907,3 +5907,7 @@ ERROR tests/toolkit/test_webframework_path_to_regex.py
 Implement sign function, export it, and add tests
 
 Guardrail: ruff + import + pytest passed.
+
+## 2026-12-04T23:59Z — rejected: (datetimes) Implement `add_business_days` in app/toolkit/datetimes.py: add a number of weekdays to a date. Add a pytest in tests/toolkit/test_datetimes.py covering the documented behaviour and at least one edge case, and export `add_business_days` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
