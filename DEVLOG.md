@@ -5901,3 +5901,9 @@ ERROR tests/toolkit/test_webframework_path_to_regex.py
 4 warnings, 19 errors in 0.32s
 
 ```
+
+## 2026-12-04T21:30Z — success: (numbers) Implement `sign` in app/toolkit/numbers.py: return -1, 0, or 1 for the sign of a number. Add a pytest in tests/toolkit/test_numbers.py covering the documented behaviour and at least one edge case, and export `sign` from app/toolkit/__init__.py.
+
+Implement sign function, export it, and add tests
+
+Guardrail: ruff + import + pytest passed.

@@ -1,6 +1,6 @@
 import pytest
 
-from app.toolkit.numbers import clamp, inverse_lerp, lerp, round_to
+from app.toolkit.numbers import clamp, inverse_lerp, lerp, round_to, sign
 
 
 def test_clamp_basic() -> None:
@@ -71,3 +71,12 @@ def test_round_to_edge_cases() -> None:
     # Zero step raises
     with pytest.raises(ValueError):
         round_to(5, 0)
+
+
+def test_sign_basic() -> None:
+    assert sign(10) == 1
+    assert sign(-7) == -1
+    assert sign(0) == 0
+    assert sign(0.0) == 0
+    # Edge case: negative zero behaves as zero
+    assert sign(-0.0) == 0
