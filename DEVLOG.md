@@ -5915,3 +5915,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-05T02:55Z — rejected: (datetimes) Implement `add_business_days` in app/toolkit/datetimes.py: add a number of weekdays to a date. Add a pytest in tests/toolkit/test_datetimes.py covering the documented behaviour and at least one edge case, and export `add_business_days` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-05T10:53Z — skipped: (datetimes) Implement `add_business_days` in app/toolkit/datetimes.py: add a number of weekdays to a date. Add a pytest in tests/toolkit/test_datetimes.py covering the documented behaviour and at least one edge case, and export `add_business_days` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
