@@ -5939,3 +5939,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-06T02:21Z — rejected: (functional) Implement `debounce` in app/toolkit/functional.py: return a function that delays calls until quiet for an interval. Add a pytest in tests/toolkit/test_functional.py covering the documented behaviour and at least one edge case, and export `debounce` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-06T10:32Z — rejected: (functional) Implement `debounce` in app/toolkit/functional.py: return a function that delays calls until quiet for an interval. Add a pytest in tests/toolkit/test_functional.py covering the documented behaviour and at least one edge case, and export `debounce` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
