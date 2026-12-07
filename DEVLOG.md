@@ -5963,3 +5963,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-07T11:44Z — rejected: (hashing) Implement `djb2` in app/toolkit/hashing.py: compute the djb2 hash of a string. Add a pytest in tests/toolkit/test_hashing.py covering the documented behaviour and at least one edge case, and export `djb2` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
