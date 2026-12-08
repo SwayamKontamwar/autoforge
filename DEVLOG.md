@@ -5985,3 +5985,25 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-08T07:07Z — rejected: (validation) Implement `is_slug` in app/toolkit/validation.py: validate a lowercase hyphenated slug. Add a pytest in tests/toolkit/test_validation.py covering the documented behaviour and at least one edge case, and export `is_slug` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-08T13:25Z — skipped: (validation) Implement `is_slug` in app/toolkit/validation.py: validate a lowercase hyphenated slug. Add a pytest in tests/toolkit/test_validation.py covering the documented behaviour and at least one edge case, and export `is_slug` from app/toolkit/__init__.py.
+
+Guardrail failed on attempt 3; code reverted.
+
+```
+$ ruff check
+(exit 1)
+invalid-syntax: Expected `import`, found `=`
+  --> app/toolkit/__init__.py:46:26
+   |
+44 | from app.toolkit.numbertheory import divisor_count, divisor_sum, euler_totient, mobius
+45 | from app.toolkit.observability import RateCounter, Stopwatch, Timer
+46 | from app.toolkit.parsing = compare_semver, parse_semver
+   |                          ^
+47 | from app.toolkit.physics import kinetic_energy, potential_energy, work_done
+48 | from app.toolkit.probability import binomial_pmf, expected_value, poisson_pmf
+   |
+
+Found 1 error.
+
+```
