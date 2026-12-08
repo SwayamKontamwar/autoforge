@@ -6007,3 +6007,7 @@ invalid-syntax: Expected `import`, found `=`
 Found 1 error.
 
 ```
+
+## 2026-12-08T19:46Z — rejected: (parsing) Implement `parse_cookie` in app/toolkit/parsing.py: parse an HTTP Cookie header into a dict. Add a pytest in tests/toolkit/test_parsing.py covering the documented behaviour and at least one edge case, and export `parse_cookie` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
