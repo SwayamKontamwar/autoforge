@@ -57,7 +57,7 @@ from app.toolkit.stats import geometric_mean, harmonic_mean, weighted_mean
 from app.toolkit.streams import batched, iterate, repeat_each
 from app.toolkit.strings import slugify, title_case, truncate, word_wrap
 from app.toolkit.structures import LFUCache, LRUCache, TTLCache
-from app.toolkit.textsearch import fuzzy_best_match, fuzzy_ratio, ngrams
+from app.toolkit.textsearch import fuzzy_best_match, fuzzy_ratio, highlight, ngrams
 from app.toolkit.units import (
     celsius_to_fahrenheit,
     celsius_to_kelvin,
@@ -122,6 +122,7 @@ __all__ = [
     "fuzzy_ratio",
     "fuzzy_best_match",
     "ngrams",
+    "highlight",
     "human_path",
     "split_extension",
     "build_query",

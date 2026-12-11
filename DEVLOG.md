@@ -6067,3 +6067,9 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-11T08:35Z — rejected: (textsearch) Implement `highlight` in app/toolkit/textsearch.py: wrap matches of a query in a string with markers. Add a pytest in tests/toolkit/test_textsearch.py covering the documented behaviour and at least one edge case, and export `highlight` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-11T10:55Z — success: (textsearch) Implement `highlight` in app/toolkit/textsearch.py: wrap matches of a query in a string with markers. Add a pytest in tests/toolkit/test_textsearch.py covering the documented behaviour and at least one edge case, and export `highlight` from app/toolkit/__init__.py.
+
+Implement highlight function, export it, and add tests
+
+Guardrail: ruff + import + pytest passed.
