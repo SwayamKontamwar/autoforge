@@ -6073,3 +6073,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Implement highlight function, export it, and add tests
 
 Guardrail: ruff + import + pytest passed.
+
+## 2026-12-11T18:21Z — rejected: (files) Implement `read_lines` in app/toolkit/files.py: read a text file into a list of stripped lines. Add a pytest in tests/toolkit/test_files.py covering the documented behaviour and at least one edge case, and export `read_lines` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
