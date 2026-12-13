@@ -6139,3 +6139,9 @@ FAILED tests/toolkit/test_colors_rgb_to_hsv.py::test_rgb_to_hsv_invalid - Failed
 2 failed, 704 passed, 22 warnings in 32.64s
 
 ```
+
+## 2026-12-13T06:57Z — skipped: (colors) Implement `lighten` in app/toolkit/colors.py: lighten a colour by a percentage. Add a pytest in tests/toolkit/test_colors.py covering the documented behaviour and at least one edge case, and export `lighten` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
