@@ -62,6 +62,7 @@ from app.toolkit.units import (
     celsius_to_fahrenheit,
     celsius_to_kelvin,
     fahrenheit_to_celsius,
+    kg_to_pounds,
     km_to_miles,
     meters_to_feet,
 )
@@ -137,6 +138,7 @@ __all__ = [
     "celsius_to_kelvin",
     "km_to_miles",
     "meters_to_feet",
+    "kg_to_pounds",
     "distance_2d",
     "manhattan_distance",
     "haversine",

@@ -6171,3 +6171,9 @@ invalid-syntax: Expected `import`, found `=`
 Found 1 error.
 
 ```
+
+## 2026-12-13T23:08Z — success: (units) Implement `kg_to_pounds` in app/toolkit/units.py: convert kilograms to pounds. Add a pytest in tests/toolkit/test_units.py covering the documented behaviour and at least one edge case, and export `kg_to_pounds` from app/toolkit/__init__.py.
+
+Fix import syntax, add kg_to_pounds implementation, export it, and test it
+
+Guardrail: ruff + import + pytest passed.
