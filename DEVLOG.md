@@ -6145,3 +6145,7 @@ FAILED tests/toolkit/test_colors_rgb_to_hsv.py::test_rgb_to_hsv_invalid - Failed
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-13T09:07Z — rejected: (units) Implement `kg_to_pounds` in app/toolkit/units.py: convert kilograms to pounds. Add a pytest in tests/toolkit/test_units.py covering the documented behaviour and at least one edge case, and export `kg_to_pounds` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
