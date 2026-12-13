@@ -6105,3 +6105,37 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-12T23:21Z — rejected: (colors) Implement `lighten` in app/toolkit/colors.py: lighten a colour by a percentage. Add a pytest in tests/toolkit/test_colors.py covering the documented behaviour and at least one edge case, and export `lighten` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-13T05:14Z — failed: (colors) Implement `lighten` in app/toolkit/colors.py: lighten a colour by a percentage. Add a pytest in tests/toolkit/test_colors.py covering the documented behaviour and at least one edge case, and export `lighten` from app/toolkit/__init__.py.
+
+Guardrail failed on attempt 2; code reverted.
+
+```
+... (truncated)
+_catch_all_still_resolves
+    /tmp/pytest-of-runner/pytest-0/test_the_suite_survives_every_0/repo/tests/test_route_precedence.py:22: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+      app = create_app()
+  
+  tests/test_route_precedence.py::test_the_catch_all_still_serves_real_short_codes
+    /tmp/pytest-of-runner/pytest-0/test_the_suite_survives_every_0/repo/tests/test_route_precedence.py:38: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+      client = TestClient(create_app())
+  
+  tests/test_route_precedence.py::test_an_unknown_short_code_is_still_a_404
+    /tmp/pytest-of-runner/pytest-0/test_the_suite_survives_every_0/repo/tests/test_route_precedence.py:48: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+      response = TestClient(create_app()).get("/definitely-not-a-code")
+  
+  tests/test_url_length.py::test_create_link_rejects_overly_long_url
+    /tmp/pytest-of-runner/pytest-0/test_the_suite_survives_every_0/repo/tests/test_url_length.py:13: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+      app = create_app(max_url_length=10)
+  
+  -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+  =========================== short test summary info ============================
+  FAILED tests/toolkit/test_colors_rgb_to_hsv.py::test_rgb_to_hsv_invalid - Failed: DID NOT RAISE TypeError
+  !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+  
+assert 1 == 0
+ +  where 1 = CompletedProcess(args=['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '-m', 'pytest', '-q', '-p', 'no:cacheprov...ID NOT RAISE TypeError\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n', stderr='').returncode
+FAILED tests/toolkit/test_colors_rgb_to_hsv.py::test_rgb_to_hsv_invalid - Failed: DID NOT RAISE TypeError
+2 failed, 704 passed, 22 warnings in 32.64s
+
+```
