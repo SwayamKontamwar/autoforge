@@ -6191,3 +6191,7 @@ Guardrail: ruff + import + pytest passed.
 ## 2026-12-14T09:30Z — rejected: (finance) Implement `npv` in app/toolkit/finance.py: compute the net present value of cash flows. Add a pytest in tests/toolkit/test_finance.py covering the documented behaviour and at least one edge case, and export `npv` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-14T17:39Z — rejected: (finance) Implement `npv` in app/toolkit/finance.py: compute the net present value of cash flows. Add a pytest in tests/toolkit/test_finance.py covering the documented behaviour and at least one edge case, and export `npv` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
