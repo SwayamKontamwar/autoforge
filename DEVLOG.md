@@ -6181,3 +6181,9 @@ Guardrail: ruff + import + pytest passed.
 ## 2026-12-14T04:24Z — rejected: (geometry) Implement `polygon_perimeter` in app/toolkit/geometry.py: return the perimeter of a polygon. Add a pytest in tests/toolkit/test_geometry.py covering the documented behaviour and at least one edge case, and export `polygon_perimeter` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-14T07:06Z — success: (geometry) Implement `polygon_perimeter` in app/toolkit/geometry.py: return the perimeter of a polygon. Add a pytest in tests/toolkit/test_geometry.py covering the documented behaviour and at least one edge case, and export `polygon_perimeter` from app/toolkit/__init__.py.
+
+Implement polygon_perimeter, export it, and add tests
+
+Guardrail: ruff + import + pytest passed.

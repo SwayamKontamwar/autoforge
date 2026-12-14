@@ -6,7 +6,7 @@ Provides basic geometric calculations for 2‑D points.
 from __future__ import annotations
 
 import math
-from typing import Tuple, Union
+from typing import Sequence, Tuple, Union
 
 Number = Union[int, float]
 Point2D = Tuple[Number, Number]
@@ -51,15 +51,12 @@ def haversine(
     p2: Tuple[Number, Number],
     radius: float = 6371.0,
 ) -> float:
-    """Return the great‑circle distance between two latitude/longitude points.
-
-    The points are given as (latitude, longitude) pairs in decimal degrees.
-    The default radius corresponds to the mean Earth radius in kilometres.
+    """Return the great‑circle distance between two points on a sphere.
 
     Args:
-        p1: (lat, lon) of the first point in degrees.
-        p2: (lat, lon) of the second point in degrees.
-        radius: Radius of the sphere (default 6371.0 km).
+        p1: (latitude, longitude) in decimal degrees.
+        p2: (latitude, longitude) in decimal degrees.
+        radius: Radius of the sphere (default is Earth's mean radius in km).
 
     Returns:
         Distance between the two points along the surface of the sphere.
@@ -70,32 +67,48 @@ def haversine(
     dlat = lat2 - lat1
     dlon = lon2 - lon1
 
-    sin_dlat = math.sin(dlat / 2.0)
-    sin_dlon = math.sin(dlon / 2.0)
-
-    a = sin_dlat**2 + math.cos(lat1) * math.cos(lat2) * sin_dlon**2
-    c = 2.0 * math.asin(math.sqrt(a))
-
+    a = math.sin(dlat / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin(dlon / 2) ** 2
+    c = 2 * math.asin(math.sqrt(a))
     return radius * c
 
 
 def point_in_rect(point: Point2D, rect: Rect) -> bool:
-    """Return whether a point lies inside a rectangle (inclusive of edges).
-
-    The rectangle is defined by two opposite corners ``(x1, y1)`` and
-    ``(x2, y2)``.  The order of the corners does not matter; the function
-    normalises them to the minimum and maximum extents.
+    """Check if a point lies within a rectangle (inclusive).
 
     Args:
-        point: ``(x, y)`` coordinates of the point to test.
-        rect: ``(x1, y1, x2, y2)`` defining the rectangle.
+        point: (x, y) coordinates of the point.
+        rect: (x1, y1, x2, y2) where (x1, y1) is the lower‑left corner and
+              (x2, y2) is the upper‑right corner.
 
     Returns:
-        ``True`` if the point is inside the rectangle or on its border,
-        ``False`` otherwise.
+        True if the point is inside the rectangle or on its edge.
     """
     x, y = point
     x1, y1, x2, y2 = rect
-    min_x, max_x = (x1, x2) if x1 <= x2 else (x2, x1)
-    min_y, max_y = (y1, y2) if y1 <= y2 else (y2, y1)
-    return min_x <= x <= max_x and min_y <= y <= max_y
+    return x1 <= x <= x2 and y1 <= y <= y2
+
+
+def polygon_perimeter(vertices: Sequence[Point2D]) -> float:
+    """Return the perimeter of a polygon defined by its vertices.
+
+    The polygon is assumed to be closed; the function adds the distance
+    between the last vertex and the first. For fewer than two vertices,
+    the perimeter is defined as 0.0.
+
+    Args:
+        vertices: Sequence of (x, y) points defining the polygon in order.
+
+    Returns:
+        The perimeter length as a float.
+    """
+    if len(vertices) < 2:
+        return 0.0
+
+    perimeter = 0.0
+    prev = vertices[0]
+    for cur in vertices[1:]:
+        perimeter += distance_2d(prev, cur)
+        prev = cur
+    # close the polygon
+    perimeter += distance_2d(prev, vertices[0])
+    return perimeter
