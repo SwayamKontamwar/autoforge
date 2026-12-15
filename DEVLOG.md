@@ -6215,3 +6215,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-15T21:50Z — rejected: (resilience) Implement `with_fallback` in app/toolkit/resilience.py: call a primary function falling back to a secondary on error. Add a pytest in tests/toolkit/test_resilience.py covering the documented behaviour and at least one edge case, and export `with_fallback` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
