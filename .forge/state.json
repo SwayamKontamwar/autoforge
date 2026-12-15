@@ -1,5 +1,5 @@
 {
-  "(config) Implement `expand_env_vars` in app/toolkit/config.py: expand ${VAR} references in config strings. Add a pytest in tests/toolkit/test_config.py covering the documented behaviour and at least one edge case, and export `expand_env_vars` from app/toolkit/__init__.py.": 1,
+  "(config) Implement `expand_env_vars` in app/toolkit/config.py: expand ${VAR} references in config strings. Add a pytest in tests/toolkit/test_config.py covering the documented behaviour and at least one edge case, and export `expand_env_vars` from app/toolkit/__init__.py.": 2,
   "__builder_fingerprint__": "f2e8d536f3bc6e7e",
   "__last_failures__": {}
 }
