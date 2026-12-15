@@ -6209,3 +6209,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-15T13:22Z — rejected: (config) Implement `expand_env_vars` in app/toolkit/config.py: expand ${VAR} references in config strings. Add a pytest in tests/toolkit/test_config.py covering the documented behaviour and at least one edge case, and export `expand_env_vars` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-15T15:26Z — skipped: (config) Implement `expand_env_vars` in app/toolkit/config.py: expand ${VAR} references in config strings. Add a pytest in tests/toolkit/test_config.py covering the documented behaviour and at least one edge case, and export `expand_env_vars` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
