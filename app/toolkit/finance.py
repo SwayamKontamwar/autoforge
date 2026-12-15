@@ -7,84 +7,71 @@ Provides functions for common financial calculations. Currently includes:
 - ``monthly_payment``: Compute the fixed monthly payment for a loan given
   principal, annual interest rate, and term in years.
 - ``present_value``: Discount a future amount back to its present value.
+- ``npv``: Compute the net present value of a series of cash flows.
 """
 
 from __future__ import annotations
 
-from typing import Union
+from typing import Sequence, Union
 
 Number = Union[int, float]
 
 
 def compound_interest(principal: Number, rate: Number, periods: int) -> float:
-    """Return the future value of *principal* after *periods* compounding periods.
+    """Return the future value of *principal* after *periods* compounding periods
+    at a per‑period *rate*.
 
-    The *rate* is expressed as a decimal (e.g., ``0.05`` for 5 %). The interest
-    compounds once per period, so the formula is::
-
-        FV = principal * (1 + rate) ** periods
-
-    Args:
-        principal: The initial amount of money. May be zero or negative.
-        rate: Interest rate per period as a decimal. Zero is allowed.
-        periods: Number of compounding periods (must be non‑negative).
-
-    Returns:
-        The future value as a float.
+    The calculation follows ``principal * (1 + rate) ** periods``.  Zero periods
+    or a zero rate leaves the principal unchanged.  The result is always a
+    ``float``.
     """
-    if periods < 0:
-        raise ValueError("periods must be non‑negative")
-    return float(principal) * (1.0 + float(rate)) ** periods
+    if periods == 0 or rate == 0:
+        return float(principal)
+    return float(principal * ((1 + rate) ** periods))
 
 
 def monthly_payment(principal: Number, annual_rate: Number, years: int) -> float:
-    """Calculate the fixed monthly payment for a loan.
+    """Return the fixed monthly payment required to amortise *principal* over
+    *years* years at *annual_rate*.
 
-    Uses the standard amortizing loan formula::
-
-        P = principal
-        r = annual_rate / 12
-        n = years * 12
-        payment = P * r / (1 - (1 + r) ** -n)
-
-    If *annual_rate* is zero, the payment is simply ``principal / n``.
-
-    Args:
-        principal: Loan amount.
-        annual_rate: Annual interest rate as a decimal.
-        years: Loan term in years (must be non‑negative).
-
-    Returns:
-        Monthly payment amount as a float.
+    The formula uses the standard annuity payment calculation.  If the annual
+    rate is zero the payment is simply ``principal / (years * 12)``.
     """
-    if years < 0:
-        raise ValueError("years must be non‑negative")
     months = years * 12
-    if months == 0:
-        raise ValueError("loan term must be at least one month")
     if annual_rate == 0:
         return float(principal) / months
-    monthly_rate = float(annual_rate) / 12.0
-    denominator = 1.0 - (1.0 + monthly_rate) ** -months
-    return float(principal) * monthly_rate / denominator
+    monthly_rate = annual_rate / 12
+    denominator = 1 - (1 + monthly_rate) ** -months
+    return float(principal * monthly_rate / denominator)
 
 
-def present_value(future_value: Number, rate: Number, periods: int) -> float:
-    """Discount *future_value* back to its present value.
+def present_value(future_amount: Number, rate: Number, periods: int) -> float:
+    """Discount *future_amount* back to its present value using *rate* per period.
 
-    The present value (PV) is computed as::
-
-        PV = future_value / (1 + rate) ** periods
-
-    Args:
-        future_value: Amount to be received in the future.
-        rate: Discount rate per period as a decimal.
-        periods: Number of periods between now and the future value
-                 (must be non‑negative).
-
-    Returns:
-        Present value as a float.
+    The calculation follows ``future_amount / (1 + rate) ** periods``.  A zero
+    rate returns the future amount unchanged.
     """
-    if periods < 0:
-        raise ValueError("periods must be non‑negative")
-    return float(future_value) / (1.0 + float(rate)) ** periods
+    if rate == 0:
+        return float(future_amount)
+    return float(future_amount / ((1 + rate) ** periods))
+
+
+def npv(cash_flows: Sequence[Number], discount_rate: Number) -> float:
+    """Compute the Net Present Value (NPV) of *cash_flows*.
+
+    ``cash_flows`` is an ordered sequence where the first element represents the
+    cash flow at time ``t = 0`` (not discounted).  Each subsequent cash flow is
+    discounted by ``(1 + discount_rate) ** t`` where ``t`` is its index in the
+    sequence.
+
+    An empty *cash_flows* sequence yields ``0.0``.  A ``discount_rate`` of zero
+    returns the simple sum of the cash flows.
+    """
+    if not cash_flows:
+        return 0.0
+    if discount_rate == 0:
+        return float(sum(cash_flows))
+    total = 0.0
+    for t, cf in enumerate(cash_flows):
+        total += cf / ((1 + discount_rate) ** t)
+    return total
