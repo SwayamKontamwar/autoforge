@@ -6229,3 +6229,37 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-16T08:08Z — failed: (cli) Implement `wrap_columns` in app/toolkit/cli.py: lay out items into aligned columns for a terminal width. Add a pytest in tests/toolkit/test_cli.py covering the documented behaviour and at least one edge case, and export `wrap_columns` from app/toolkit/__init__.py.
+
+Guardrail failed on attempt 1; code reverted.
+
+```
+... (truncated)
+as been deprecated, please use `examples` instead
+      app = create_app(max_url_length=10)
+  
+  -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+  =========================== short test summary info ============================
+  FAILED tests/toolkit/test_cli_confirm.py::test_confirm_prompt_with_default_and_empty_input - AssertionError: assert None is True
+   +  where None = confirm_prompt('Proceed? ', default=True)
+  !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+  
+assert 1 == 0
+ +  where 1 = CompletedProcess(args=['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '-m', 'pytest', '-q', '-p', 'no:cacheprov...eed? \', default=True)\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n', stderr='').returncode
+FAILED tests/toolkit/test_cli_confirm.py::test_confirm_prompt_with_default_and_empty_input - AssertionError: assert None is True
+ +  where None = confirm_prompt('Proceed? ', default=True)
+FAILED tests/toolkit/test_cli_confirm.py::test_confirm_prompt_explicit_and_invalid_inputs - AssertionError: assert None is True
+ +  where None = confirm_prompt('Proceed? ')
+FAILED tests/toolkit/test_cli_progress_bar.py::test_progress_bar_empty - AssertionError: assert None == '[----------]'
+ +  where None = progress_bar(0.0, width=10)
+FAILED tests/toolkit/test_cli_progress_bar.py::test_progress_bar_half - AssertionError: assert None == '[#####-----]'
+ +  where None = progress_bar(0.5, width=10)
+FAILED tests/toolkit/test_cli_progress_bar.py::test_progress_bar_full_and_overflow - AssertionError: assert None == '[########]'
+ +  where None = progress_bar(1.0, width=8)
+FAILED tests/toolkit/test_cli_progress_bar.py::test_progress_bar_negative_clamped - AssertionError: assert None == '[------]'
+ +  where None = progress_bar(-0.3, width=6)
+FAILED tests/toolkit/test_cli_progress_bar.py::test_progress_bar_invalid_width - Failed: DID NOT RAISE ValueError
+8 failed, 704 passed, 22 warnings in 44.93s
+
+```
