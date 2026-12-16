@@ -6263,3 +6263,7 @@ FAILED tests/toolkit/test_cli_progress_bar.py::test_progress_bar_invalid_width -
 8 failed, 704 passed, 22 warnings in 44.93s
 
 ```
+
+## 2026-12-16T09:30Z — rejected: (cli) Implement `wrap_columns` in app/toolkit/cli.py: lay out items into aligned columns for a terminal width. Add a pytest in tests/toolkit/test_cli.py covering the documented behaviour and at least one edge case, and export `wrap_columns` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
