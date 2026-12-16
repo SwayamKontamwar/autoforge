@@ -6273,3 +6273,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-16T18:22Z — rejected: (webframework) Implement `query_middleware` in app/toolkit/webframework.py: middleware that parses the query string onto the request. Add a pytest in tests/toolkit/test_webframework.py covering the documented behaviour and at least one edge case, and export `query_middleware` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
