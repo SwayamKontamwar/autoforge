@@ -1,4 +1,5 @@
 {
+  "(serialization) Implement `stable_json` in app/toolkit/serialization.py: serialise a value to JSON with sorted keys for stable output. Add a pytest in tests/toolkit/test_serialization.py covering the documented behaviour and at least one edge case, and export `stable_json` from app/toolkit/__init__.py.": 1,
   "__builder_fingerprint__": "f2e8d536f3bc6e7e",
   "__last_failures__": {}
 }

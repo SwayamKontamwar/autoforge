@@ -6301,3 +6301,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-17T18:26Z — rejected: (serialization) Implement `stable_json` in app/toolkit/serialization.py: serialise a value to JSON with sorted keys for stable output. Add a pytest in tests/toolkit/test_serialization.py covering the documented behaviour and at least one edge case, and export `stable_json` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
