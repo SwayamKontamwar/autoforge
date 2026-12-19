@@ -6369,3 +6369,9 @@ FAILED tests/toolkit/test_bits.py::test_clear_bit_basic - assert 8 == 10
 ## 2026-12-19T00:30Z — rejected: (bits) Implement `count_leading_zeros` in app/toolkit/bits.py: count leading zero bits in a fixed-width integer. Add a pytest in tests/toolkit/test_bits.py covering the documented behaviour and at least one edge case, and export `count_leading_zeros` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-19T08:04Z — skipped: (bits) Implement `count_leading_zeros` in app/toolkit/bits.py: count leading zero bits in a fixed-width integer. Add a pytest in tests/toolkit/test_bits.py covering the documented behaviour and at least one edge case, and export `count_leading_zeros` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
