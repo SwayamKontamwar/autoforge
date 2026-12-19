@@ -6383,3 +6383,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-19T17:38Z — rejected: (streams) Implement `peekable` in app/toolkit/streams.py: wrap an iterator so its next item can be peeked. Add a pytest in tests/toolkit/test_streams.py covering the documented behaviour and at least one edge case, and export `peekable` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-19T20:23Z — skipped: (streams) Implement `peekable` in app/toolkit/streams.py: wrap an iterator so its next item can be peeked. Add a pytest in tests/toolkit/test_streams.py covering the documented behaviour and at least one edge case, and export `peekable` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
