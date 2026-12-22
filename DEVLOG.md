@@ -6435,3 +6435,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-21T23:42Z — rejected: (numbertheory) Implement `is_deficient` in app/toolkit/numbertheory.py: test whether an integer is deficient. Add a pytest in tests/toolkit/test_numbertheory.py covering the documented behaviour and at least one edge case, and export `is_deficient` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-22T02:41Z — rejected: (numbertheory) Implement `is_deficient` in app/toolkit/numbertheory.py: test whether an integer is deficient. Add a pytest in tests/toolkit/test_numbertheory.py covering the documented behaviour and at least one edge case, and export `is_deficient` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
