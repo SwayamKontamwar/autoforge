@@ -6463,3 +6463,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-23T01:25Z — rejected: (probability) Implement `bayes` in app/toolkit/probability.py: apply Bayes' theorem to update a prior with a likelihood. Add a pytest in tests/toolkit/test_probability.py covering the documented behaviour and at least one edge case, and export `bayes` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-23T08:53Z — rejected: (probability) Implement `bayes` in app/toolkit/probability.py: apply Bayes' theorem to update a prior with a likelihood. Add a pytest in tests/toolkit/test_probability.py covering the documented behaviour and at least one edge case, and export `bayes` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
