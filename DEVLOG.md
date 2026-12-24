@@ -6487,3 +6487,60 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-24T08:59Z — failed: (markdown) Implement `md_heading` in app/toolkit/markdown.py: build a markdown heading of a given level. Add a pytest in tests/toolkit/test_markdown.py covering the documented behaviour and at least one edge case, and export `md_heading` from app/toolkit/__init__.py.
+
+Guardrail failed on attempt 1; code reverted.
+
+```
+... (truncated)
+alse)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR tests/toolkit/test_algorithms.py
+ERROR tests/toolkit/test_bits.py
+ERROR tests/toolkit/test_cli.py
+ERROR tests/toolkit/test_cli_confirm.py
+ERROR tests/toolkit/test_cli_progress_bar.py
+ERROR tests/toolkit/test_config.py
+ERROR tests/toolkit/test_config_deep_get.py
+ERROR tests/toolkit/test_datetimes.py
+ERROR tests/toolkit/test_datetimes_humanize.py
+ERROR tests/toolkit/test_datetimes_now.py
+ERROR tests/toolkit/test_numbertheory.py
+ERROR tests/toolkit/test_observability.py
+ERROR tests/toolkit/test_parsing.py
+ERROR tests/toolkit/test_physics.py
+ERROR tests/toolkit/test_physics_work.py
+ERROR tests/toolkit/test_probability.py
+ERROR tests/toolkit/test_probability_expected.py
+ERROR tests/toolkit/test_randomness.py
+ERROR tests/toolkit/test_regexutil.py
+ERROR tests/toolkit/test_regexutil_hashtags.py
+ERROR tests/toolkit/test_regexutil_mentions.py
+ERROR tests/toolkit/test_regexutil_urls.py
+ERROR tests/toolkit/test_resilience.py
+ERROR tests/toolkit/test_resilience_circuitbreaker.py
+ERROR tests/toolkit/test_scheduling.py
+ERROR tests/toolkit/test_security.py
+ERROR tests/toolkit/test_serialization.py
+ERROR tests/toolkit/test_serialization_dataclass.py
+ERROR tests/toolkit/test_statemachine.py
+ERROR tests/toolkit/test_stats.py
+ERROR tests/toolkit/test_streams.py
+ERROR tests/toolkit/test_strings.py
+ERROR tests/toolkit/test_strings_title_case.py
+ERROR tests/toolkit/test_structures.py
+ERROR tests/toolkit/test_structures_ttl.py
+ERROR tests/toolkit/test_textsearch.py
+ERROR tests/toolkit/test_textsearch_highlight.py
+ERROR tests/toolkit/test_units.py
+ERROR tests/toolkit/test_validation.py
+ERROR tests/toolkit/test_vectors3d.py
+ERROR tests/toolkit/test_webframework.py
+ERROR tests/toolkit/test_webframework_path_to_regex.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 42 errors during collection !!!!!!!!!!!!!!!!!!!
+4 warnings, 42 errors in 0.37s
+
+```
