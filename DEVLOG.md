@@ -6568,3 +6568,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-25T15:11Z — rejected: (i18n) Implement `direction_of` in app/toolkit/i18n.py: return ltr or rtl for a language code. Add a pytest in tests/toolkit/test_i18n.py covering the documented behaviour and at least one edge case, and export `direction_of` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
