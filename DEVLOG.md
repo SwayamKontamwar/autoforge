@@ -6558,3 +6558,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-24T22:04Z — rejected: (calendars) Implement `month_calendar` in app/toolkit/calendars.py: return a month as weeks of day numbers. Add a pytest in tests/toolkit/test_calendars.py covering the documented behaviour and at least one edge case, and export `month_calendar` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-25T01:20Z — rejected: (calendars) Implement `month_calendar` in app/toolkit/calendars.py: return a month as weeks of day numbers. Add a pytest in tests/toolkit/test_calendars.py covering the documented behaviour and at least one edge case, and export `month_calendar` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
