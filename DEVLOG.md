@@ -6600,3 +6600,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-26T18:04Z — rejected: (physics) Implement `projectile_flight_time` in app/toolkit/physics.py: compute the flight time of a projectile. Add a pytest in tests/toolkit/test_physics.py covering the documented behaviour and at least one edge case, and export `projectile_flight_time` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-26T21:00Z — rejected: (physics) Implement `projectile_flight_time` in app/toolkit/physics.py: compute the flight time of a projectile. Add a pytest in tests/toolkit/test_physics.py covering the documented behaviour and at least one edge case, and export `projectile_flight_time` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
