@@ -6642,3 +6642,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2026-12-28T18:10Z — rejected: (scheduling) Implement `debounce_times` in app/toolkit/scheduling.py: collapse a burst of timestamps to the last per window. Add a pytest in tests/toolkit/test_scheduling.py covering the documented behaviour and at least one edge case, and export `debounce_times` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-28T23:22Z — rejected: (scheduling) Implement `debounce_times` in app/toolkit/scheduling.py: collapse a burst of timestamps to the last per window. Add a pytest in tests/toolkit/test_scheduling.py covering the documented behaviour and at least one edge case, and export `debounce_times` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
