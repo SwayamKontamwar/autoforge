@@ -6660,3 +6660,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-29T09:44Z — rejected: (statemachine) Implement `reachable_states` in app/toolkit/statemachine.py: return the states reachable from a start state. Add a pytest in tests/toolkit/test_statemachine.py covering the documented behaviour and at least one edge case, and export `reachable_states` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-29T15:57Z — skipped: (statemachine) Implement `reachable_states` in app/toolkit/statemachine.py: return the states reachable from a start state. Add a pytest in tests/toolkit/test_statemachine.py covering the documented behaviour and at least one edge case, and export `reachable_states` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
