@@ -6674,3 +6674,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2026-12-29T22:45Z — rejected: (graphx) Implement `kosaraju_scc` in app/toolkit/graphx.py: find strongly connected components via Kosaraju. Add a pytest in tests/toolkit/test_graphx.py covering the documented behaviour and at least one edge case, and export `kosaraju_scc` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2026-12-30T01:53Z — skipped: (graphx) Implement `kosaraju_scc` in app/toolkit/graphx.py: find strongly connected components via Kosaraju. Add a pytest in tests/toolkit/test_graphx.py covering the documented behaviour and at least one edge case, and export `kosaraju_scc` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
