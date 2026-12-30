@@ -6680,3 +6680,7 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
 
 Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
+
+## 2026-12-30T09:31Z — rejected: (ml) Implement `min_max_scaler` in app/toolkit/ml.py: fit and apply min-max feature scaling. Add a pytest in tests/toolkit/test_ml.py covering the documented behaviour and at least one edge case, and export `min_max_scaler` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
