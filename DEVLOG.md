@@ -6730,3 +6730,9 @@ Patch rejected: the provider stopped mid-answer at the completion limit. Return 
 ## 2027-01-01T09:55Z — rejected: (numbers) Implement `is_close` in app/toolkit/numbers.py: compare two floats within a relative and absolute tolerance. Add a pytest in tests/toolkit/test_numbers.py covering the documented behaviour and at least one edge case, and export `is_close` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2027-01-01T16:04Z — skipped: (numbers) Implement `is_close` in app/toolkit/numbers.py: compare two floats within a relative and absolute tolerance. Add a pytest in tests/toolkit/test_numbers.py covering the documented behaviour and at least one edge case, and export `is_close` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
