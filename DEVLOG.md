@@ -6740,3 +6740,7 @@ Skipped after 3 out-of-bounds attempts so the backlog keeps moving.
 ## 2027-01-01T20:52Z — rejected: (datetimes) Implement `is_weekend` in app/toolkit/datetimes.py: return whether a date falls on a Saturday or Sunday. Add a pytest in tests/toolkit/test_datetimes.py covering the documented behaviour and at least one edge case, and export `is_weekend` from app/toolkit/__init__.py.
 
 Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
+
+## 2027-01-01T22:49Z — rejected: (datetimes) Implement `is_weekend` in app/toolkit/datetimes.py: return whether a date falls on a Saturday or Sunday. Add a pytest in tests/toolkit/test_datetimes.py covering the documented behaviour and at least one edge case, and export `is_weekend` from app/toolkit/__init__.py.
+
+Patch rejected: the provider stopped mid-answer at the completion limit. Return fewer files, and keep each file small; split large work across runs.
